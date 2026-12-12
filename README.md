@@ -26,6 +26,77 @@ Nailchemy is a Flutter-based appointment and business management application des
 | Flutter Local Notifications | Appointment reminders |
 | Timezone | Notification scheduling |
 
+## Getting Started
+
+Follow these instructions to set up and run Nailchemy locally.
+
+### Prerequisites
+
+Before starting, make sure you have installed:
+
+- [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- [Dart SDK](https://dart.dev/get-dart) (included with Flutter)
+- [Android Studio](https://developer.android.com/studio) or Visual Studio Code
+- Android Emulator or a physical Android device
+- A [Supabase](https://supabase.com/) account and project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Keamo-Molefane/Nailchemy.git
+cd Nailchemy
+```
+
+### 2. Install Dependencies
+
+Download the Flutter packages required by the application:
+
+```bash
+flutter pub get
+```
+
+### 3. Run the Application
+
+Before running the application, ensure that your Supabase configuration has been completed as described in the [Backend Configuration](#backend-configuration) section.
+
+Connect an Android device or start an Android emulator, then execute:
+
+```bash
+flutter run
+```
+
+### 4. Build an APK
+
+To generate an Android APK:
+
+```bash
+flutter build apk --release
+```
+
+The generated APK can be found at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+### 5. Run Tests and Code Analysis
+
+Run Flutter's static analysis:
+
+```bash
+flutter analyze
+```
+
+Run the project's automated tests:
+
+```bash
+flutter test
+```
+
+## Platform Compatibility
+
+Nailchemy includes native Android functionality for appointment notifications and its home-screen widget. These features are implemented specifically for Android and may require additional implementation for other platforms.
+
 ## Project Structure
 
 ```text
