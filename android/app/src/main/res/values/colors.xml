@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_background">#EDE7E9</color>
+
+    <!-- Home-screen widget: same brand palette as lib/theme/app_colors.dart -->
+    <color name="widget_background">#EDE7E9</color>
+    <color name="widget_deep_mauve">#68445F</color>
+    <color name="widget_deep_plum">#30252E</color>
+    <color name="widget_slate_blue">#526A91</color>
+    <color name="widget_row">#F7F1F5</color>
+    <color name="widget_chip">#DCD1E1</color>
+    <color name="widget_faded">#9A8C96</color>
+</resources>
