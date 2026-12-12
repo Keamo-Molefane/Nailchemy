@@ -94,4 +94,4 @@ To run the application with your own Supabase project:
 3. Configure Row Level Security (RLS) policies appropriate to your deployment.
 4. Update the Supabase project URL and publishable key in `lib/main.dart`.
 
-**Security note:** Never expose
+**Security note:** Never expose your Supabase `service_role` key or other secret credentials in client-side code or public repositories. The publishable key is intended for client-side use, but your database must be protected with properly configured Row Level Security (RLS) policies.
